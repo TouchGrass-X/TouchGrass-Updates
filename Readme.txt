@@ -1,0 +1,1 @@
+This is a mainly a Botting Program for MapleStory
